@@ -1,0 +1,9 @@
+{
+  "pluginId": "legado",
+  "pluginVersion": "0.1.0",
+  "title": "书源阅读",
+  "description": "导入 legado / 阅读 3.0 书源，书源搜索、书架、目录与正文阅读",
+  "requires": ["ui"],
+  "capabilities": ["network", "storage"],
+  "abis": ["arm64-v8a", "armeabi-v7a"]
+}
